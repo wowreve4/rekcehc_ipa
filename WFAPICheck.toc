@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: WF API Check
+## Notes: Runtime API conformance self-check for WoW Forever. Declarative manifest + read-only probes.
+## Author: research
+## Version: 0.1.0
+## SavedVariables: WFAPICheckDB
+## AllowLoadGameType: forever
+## X-Category: Utility
+
+Core.lua
+Probes.lua
+Manifest.lua
+Report.lua
+Options.lua
